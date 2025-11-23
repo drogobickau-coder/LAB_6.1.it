@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest6.1.it.cpp
+C:\Users\drogo\source\repos\LAB_6.1.it\LAB_6.1.it\lab.cpp(39,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest6.1.it.cpp')
+  
+     Creating library C:\Users\drogo\source\repos\LAB_6.1.it\x64\Debug\UnitTest6.1.it.lib and object C:\Users\drogo\source\repos\LAB_6.1.it\x64\Debug\UnitTest6.1.it.exp
+  UnitTest6.1.it.vcxproj -> C:\Users\drogo\source\repos\LAB_6.1.it\x64\Debug\UnitTest6.1.it.dll
